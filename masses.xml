@@ -76,7 +76,7 @@ Per Gilbert J. Garraghan, S.J. ("Catholic First Things in the United States," Mi
     <modern_diocese>Diocese of St Petersburg</modern_diocese>
     <historical_diocese>Unorganized</historical_diocese>
     <date_display>April 16, 1528</date_display>
-    <date_sort>1528-16-04</date_sort>
+    <date_sort>1528-04-16</date_sort>
     <date_precision>exact</date_precision>
     <priest>Fr. Juan Xuarez, OFM</priest>
     <religious_order>Order of Friars Minor (Franciscans)</religious_order>
@@ -457,6 +457,10 @@ A more elaborate, and harder to credit, description comes from Gaspar Perez de V
       <source label="America's First Mass — Catholic World Report" url="https://www.catholicworldreport.com/2014/05/13/americas-first-mass/" />
       <source label="Antonio de la Ascensión's account of the Vizcaíno voyage, California Historical Society Quarterly, Vol. 7, No. 4 (1928)" url="" />
     </sources>
+    <images>
+      <image url="/img/entries/a1d7778d4bb18a95.jpg" caption="" />
+      <image url="/img/entries/b08661b24f116e9b.jpg" caption="" />
+    </images>
   </entry>
   <entry id="california-monterey-1602">
     <location>Monterey</location>
@@ -857,7 +861,7 @@ Further sources: Gilbert J. Garraghan, S.J., "Catholic First Things in the Unite
     <modern_diocese>New York</modern_diocese>
     <historical_diocese></historical_diocese>
     <date_display>October 30, 1683</date_display>
-    <date_sort>1683-30-10</date_sort>
+    <date_sort>1683-10-30</date_sort>
     <date_precision>exact</date_precision>
     <priest>Thomas Harvey SJ, Henry Harrison SJ, or Charles Gage SJ</priest>
     <religious_order>Society of Jesus (Jesuits)</religious_order>
@@ -878,7 +882,7 @@ Further sources: Gilbert J. Garraghan, S.J., "Catholic First Things in the Unite
     <modern_diocese>Tyler</modern_diocese>
     <historical_diocese>Guadalajara</historical_diocese>
     <date_display>May 24, 1690</date_display>
-    <date_sort>1690-24-05</date_sort>
+    <date_sort>1690-05-24</date_sort>
     <date_precision>exact</date_precision>
     <priest>Fr Damián Massanet, OFM</priest>
     <religious_order>Order of Friars Minor (Franciscans)</religious_order>
@@ -1237,6 +1241,36 @@ The Old Ursuline Convent calls Boyer the "first rector," which I take as loose p
     <sources>
       <source label="Historic Marker Database" url="https://www.hmdb.org/m.asp?m=116299" />
     </sources>
+  </entry>
+  <entry id="louisiana-state-capitol-building-site-baton-rouge-1722">
+    <location>State Capitol site, Baton Rouge</location>
+    <state_territory>Louisiana</state_territory>
+    <county>East Baton Rouge Parish</county>
+    <modern_diocese>Diocese of Baton Rouge</modern_diocese>
+    <historical_diocese>Unorganized</historical_diocese>
+    <date_display>January 1, 1722</date_display>
+    <date_sort>1722-01-01</date_sort>
+    <date_precision>exact</date_precision>
+    <priest>Père Pierre Charlevoix, SJ</priest>
+    <religious_order>Society of Jesus (Jesuits)</religious_order>
+    <rite>Roman (Latin) Rite</rite>
+    <expedition></expedition>
+    <expedition_id></expedition_id>
+    <lat>30.457057</lat>
+    <lng>-91.187374</lng>
+    <confidence>confirmed</confidence>
+    <submitter_twitter>_catholicwest</submitter_twitter>
+    <notes>"The Christian history of the Diocese of Baton Rouge began with little-known but heroic efforts of French missionaries among the native American peoples of the area. In particular, French Jesuits and Capuchin Franciscans were responsible for the preaching of the Gospel along the Mississippi River during the first half of the 18th century. It is recorded that Père Pierre Charlevoix, S.J., celebrated the first Eucharist in Baton Rouge on New Year's Day, 1722, on the present site of the State Capitol building."
+
+Garraghan has an earlier Mass in 1700 but not in Baton Rouge. 
+
+Further sources: Gilbert J. Garraghan, S.J., "Catholic First Things in the United States," Mid-America: An Historical Review, vol. 21 (1939) — https://archive.org/details/midamericahistor21unse/</notes>
+    <sources>
+      <source label="Diocese of Baton Rouge — History" url="https://diobr.org/history" />
+    </sources>
+    <images>
+      <image url="/img/entries/45105c41c6ddba97.jpg" caption="Marker in New Orleans showing Charlevoix's ministry in southern Louisiana" />
+    </images>
   </entry>
   <entry id="minnesota-fort-beauharnois-1727">
     <location>Fort Beauharnois</location>
@@ -1830,7 +1864,7 @@ Father Bonnecamp journaled that six “Celoron Lead Plates” were buried during
     <modern_diocese>Diocese of Providence</modern_diocese>
     <historical_diocese>Unorganized</historical_diocese>
     <date_display>July 23, 1780</date_display>
-    <date_sort>1780-23-07</date_sort>
+    <date_sort>1780-07-23</date_sort>
     <date_precision>exact</date_precision>
     <priest>Unkown</priest>
     <religious_order>Other</religious_order>
@@ -2120,6 +2154,31 @@ Including pic of HMDB's Chouteau's Post marker for geolocation purposes.</notes>
       <image url="/img/entries/6d66dc2cb4bf1b23.jpg" caption="HMDB Marker" />
     </images>
   </entry>
+  <entry id="new-jersey-st-mary-s-church-pleasant-mills-1830">
+    <location>St. Mary's Church</location>
+    <state_territory>New Jersey</state_territory>
+    <county>Gloucester County</county>
+    <modern_diocese>Diocese of Camden</modern_diocese>
+    <historical_diocese>Archdiocese of Baltimore / Archdiocese of Philadelphia(?)</historical_diocese>
+    <date_display>August 15, 1830</date_display>
+    <date_sort>1830-08-15</date_sort>
+    <date_precision>exact</date_precision>
+    <priest>Bishop Francis Kenrick</priest>
+    <religious_order>Diocesan / Secular clergy</religious_order>
+    <rite>Roman (Latin) Rite</rite>
+    <expedition></expedition>
+    <expedition_id></expedition_id>
+    <lat>39.896598</lat>
+    <lng>-75.121394</lng>
+    <confidence>confirmed</confidence>
+    <submitter_twitter>_catholicwest</submitter_twitter>
+    <notes>The present entry concerns the August 15, 1830 dedication of St. Mary's Church at Pleasant Mills—the fourth Catholic church erected in New Jersey and the first in the Diocese of Camden's present territorial bounds. Though this is a church dedication rather than a first Mass, Garraghan's documentation of Schneider's earlier ministry (evidenced by baptismal registers from 1742–1744) anchors Catholic presence to the colonial era. The region remained under Baltimore's jurisdiction until 1808, when it passed to Philadelphia. This entry came out of a search of the Diocese of Camden's own website, whose diocesan-history page states that 'Bishop Francis Kenrick dedicated the St. Mary's Church in Pleasant Mills on August 15, 1830, the fourth Catholic church in New Jersey and the first in the present-day Diocese of Camden.'
+
+Further sources: Gilbert J. Garraghan, S.J., "Catholic First Things in the United States," Mid-America: An Historical Review, vol. 21 (1939) — https://archive.org/details/midamericahistor21unse/</notes>
+    <sources>
+      <source label="Diocese of Camden — Diocesan History" url="https://www.camdendiocese.org/diocese-history/" />
+    </sources>
+  </entry>
   <entry id="iowa-dubuque-1833">
     <location>Dubuque</location>
     <state_territory>Iowa</state_territory>
@@ -2200,6 +2259,34 @@ Further sources: Sr. Loretta Pastva, SND, Proclaiming the Good News in the Heart
     <sources>
       <source label="Diocese of Jefferson City — Diocesan History" url="https://diojeffcity.org/about-us/history/" />
     </sources>
+  </entry>
+  <entry id="missouri-st-francis-xavier-taos-1838">
+    <location>4277 Hwy U, Rich Fountain, MO 65035</location>
+    <state_territory>Missouri</state_territory>
+    <county></county>
+    <modern_diocese>Diocese of Jefferson City</modern_diocese>
+    <historical_diocese>Diocese of St Louis</historical_diocese>
+    <date_display>May 28, 1838</date_display>
+    <date_sort>1838-05-28</date_sort>
+    <date_precision>exact</date_precision>
+    <priest>Fr. Ferdinand Helias, S.J.</priest>
+    <religious_order>Society of Jesus (Jesuits)</religious_order>
+    <rite>Roman (Latin) Rite</rite>
+    <expedition></expedition>
+    <expedition_id></expedition_id>
+    <lat>38.39694</lat>
+    <lng>-91.88139</lng>
+    <confidence>confirmed</confidence>
+    <submitter_twitter>_catholicwest</submitter_twitter>
+    <notes>Fr. Ferdinand Helias, a Belgian Jesuit, came to the area now known as Taos in the summer of 1838 to serve German immigrant families. He offered Mass for the first time on May 28, 1838, for approximately twenty families. Per Sr. Loretta Pastva, SND (Proclaiming the Good News in the Heart of Missouri, 2006), this Mass inaugurated Catholic worship among this German-speaking community in central Missouri. This entry came out of a search of the Diocese of Jefferson City's own website, which details Fr. Helias's pastoral visits and credits Pastva's scholarship for the specific dates and community context.
+
+Further sources: Sr. Loretta Pastva, SND, Proclaiming the Good News in the Heart of Missouri (2006)</notes>
+    <sources>
+      <source label="Diocese of Jefferson City — Diocesan History" url="https://diojeffcity.org/about-us/history/" />
+    </sources>
+    <images>
+      <image url="/img/entries/dbcc58ab9cc75a7b.jpg" caption="" />
+    </images>
   </entry>
   <entry id="washington-fort-colville-1838">
     <location>Fort Colville</location>
@@ -2467,6 +2554,29 @@ Also verified at Diocese of Cheyenne history page https://files.ecatholic.com/25
       <source label="Big Sky Words" url="https://www.bigskywords.com/montana-blog/father-pierre-jean-de-smet-heeds-the-call" />
     </sources>
   </entry>
+  <entry id="california-private-home-on-5th-and-l-streets-sacramento-1850">
+    <location>5th and L streets</location>
+    <state_territory>California</state_territory>
+    <county>Sacramento County</county>
+    <modern_diocese>Diocese of Sacramento</modern_diocese>
+    <historical_diocese></historical_diocese>
+    <date_display>August 10, 1850</date_display>
+    <date_sort>1840-08-10</date_sort>
+    <date_precision>exact</date_precision>
+    <priest>Fr. Peter Augustine Anderson</priest>
+    <religious_order>Order of Preachers (Dominicans)</religious_order>
+    <rite>Roman (Latin) Rite</rite>
+    <expedition></expedition>
+    <expedition_id></expedition_id>
+    <lat>38.5794</lat>
+    <lng>-121.5005</lng>
+    <confidence>confirmed</confidence>
+    <submitter_twitter>_catholicwest</submitter_twitter>
+    <notes>On August 10, 1850, Father Peter Augustine Anderson, O.P., celebrated the first recorded Mass in Sacramento at a private home on 5th and L streets, during the early Gold Rush. The occasion drew California's first governor, Peter Burnett, who donated land (at 7th and K streets) for what became the first of four churches dedicated to Saint Rose of Lima. Tragically, Father Anderson succumbed to cholera less than three months later, ministering to the afflicted. This entry came out of a search of the Diocese of Sacramento's own website, which documents this historic celebration and its significance to the young diocese.</notes>
+    <sources>
+      <source label="Diocese of Sacramento — History" url="https://diocese-sacramento.org/history" />
+    </sources>
+  </entry>
   <entry id="wisconsin-shullsburg-1841">
     <location>Shullsburg</location>
     <state_territory>Wisconsin</state_territory>
@@ -2592,6 +2702,29 @@ Also note: Jesuit Archive has sketches from Fr Point's time in northern Idaho. h
     <images>
       <image url="/img/entries/3b97b50fc97030a2.jpg" caption="" />
     </images>
+  </entry>
+  <entry id="ohio-cathedral-of-st-john-the-evangelist-cleveland-1848">
+    <location>Cathedral of St. John the Evangelist</location>
+    <state_territory>Ohio</state_territory>
+    <county>Cuyahoga County</county>
+    <modern_diocese>Diocese of Cleveland</modern_diocese>
+    <historical_diocese></historical_diocese>
+    <date_display>December 25, 1848</date_display>
+    <date_sort>1848-12-25</date_sort>
+    <date_precision>exact</date_precision>
+    <priest></priest>
+    <religious_order>Diocesan / Secular clergy</religious_order>
+    <rite>Roman (Latin) Rite</rite>
+    <expedition></expedition>
+    <expedition_id></expedition_id>
+    <lat>41.503014</lat>
+    <lng>-81.68806</lng>
+    <confidence>confirmed</confidence>
+    <submitter_twitter>_catholicwest</submitter_twitter>
+    <notes>Christmas Day 1848 marks the first Mass at the site of what became the Cathedral of St. John the Evangelist in Cleveland. The celebration took place in the temporary Chapel of the Nativity, erected mere weeks after the cornerstone was laid on October 22, 1848. The cathedral building itself would not be completed until 1852. During weekdays, the temporary chapel also served as a school. This liturgy inaugurated Catholic worship at the cathedral site, which would grow into a major institutional presence in the Diocese of Cleveland. This entry came out of a search of the Diocese of Cleveland's own website, which documents the 175th anniversary of the cathedral and the Christmas 1848 first Mass.</notes>
+    <sources>
+      <source label="Diocese of Cleveland — Mass Gala Highlight 175th Anniversary of Cathedral of St. John the Evangelist" url="https://www.dioceseofcleveland.org/news/newsroom/2024/09/18/mass-gala-highlight-175th-anniversary-of-cathedral-of-st-john-the-evangelist" />
+    </sources>
   </entry>
   <entry id="texas-panna-maria-1854">
     <location>Panna Maria</location>
@@ -2740,6 +2873,36 @@ Put the pin at 5500 Swiss Ave, Dallas, TX 75214</notes>
     </sources>
     <images>
       <image url="/img/entries/a82d1428b8be8876.jpg" caption="Sign at St Joseph's Catholic Church" />
+    </images>
+  </entry>
+  <entry id="oregon-country-spokane-river-region">
+    <location>Spokane River region</location>
+    <state_territory>Oregon Country</state_territory>
+    <county>Stevens County</county>
+    <modern_diocese>Diocese of Spokane</modern_diocese>
+    <historical_diocese>Diocese of Nesqually</historical_diocese>
+    <date_display>December 8, 1866</date_display>
+    <date_sort>1866-12-08</date_sort>
+    <date_precision>exact</date_precision>
+    <priest>Fathers Giorda, Caruana, Cataldo, SJ</priest>
+    <religious_order>Society of Jesus (Jesuits)</religious_order>
+    <rite>Roman (Latin) Rite</rite>
+    <expedition>St. Michael's Mission (part of the Rocky Mountain Mission)</expedition>
+    <expedition_id></expedition_id>
+    <lat>47.73011132227063</lat>
+    <lng>-117.3286899275</lng>
+    <confidence>confirmed</confidence>
+    <submitter_twitter>ecofire2</submitter_twitter>
+    <notes>First evangelizing and establishment of a mission to the Spokane tribe, and presumably mass on the reservation. Presbyterians had arrived two decades prior to convert the lower Spokane tribe, in conjunction with support from Spokane Garry, one of the chief's sons and a Christian convert educated by whites. During a few months absence by Spokane Garry Jesuit missionaries moved in and erected St Michael's mission. Without any leadership present, the tribe allowed the Jesuits to preach for 3 months at which point the Jesuits stated they would peacefully leave if their presence was unwanted. At the end of this period, half of the upper Spokane tribe was converted. Arguably, the early efforts of the Jesuits with the Couer d'Alene (CdA) tribe were influential, as the CdA tribe was chastising the Spokane as heretics for being instructed by protestants. 
+Father Caruana is credited with the earliest religious services but Father Cataldo, of Gonzaga fame, is credited with the bulk of the leadership during St Michael's missionary efforts.
+https://spokanehistorical.org/items/show/612
+https://spokanehistorical.org/items/show/947</notes>
+    <sources>
+      <source label="The case of Spokane Gerry, bulletin of the spokane historical society" url="https://dn760108.eu.archive.org/0/items/bulletinofspokan00eastuoft/bulletinofspokan00eastuoft.pdf" />
+    </sources>
+    <images>
+      <image url="/img/entries/a4e49f09c26465af.jpg" caption="Historical Marker" />
+      <image url="/img/entries/2449346392907edb.jpg" caption="" />
     </images>
   </entry>
   <entry id="texas-new-waverly-1868">
@@ -3034,7 +3197,7 @@ While Spanish colonial history records Franciscan friars interacting with a Nati
     <modern_diocese>Personal Ordinariate of the Chair of Saint Peter</modern_diocese>
     <historical_diocese>Archdiocese of San Antonio</historical_diocese>
     <date_display>August 15, 1983</date_display>
-    <date_sort>1983-15-08</date_sort>
+    <date_sort>1983-08-15</date_sort>
     <date_precision>exact</date_precision>
     <priest>Father Christopher G. Phillips</priest>
     <religious_order></religious_order>
